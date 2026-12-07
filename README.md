@@ -36,7 +36,7 @@
 
 <div align="center">
   <a href="https://github.com/elis1408/Jogo-MSF-Miraculous-Strong-Fighter">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=elis1408&repo=Jogo-MSF-Miraculous-Strong-Fighter&title_color=9333EA&icon_color=EC4899&text_color=4B5563&bg_color=FDF2F8&border_color=F9A8D4&border_radius=12" alt="Jogo MSF - Miraculous Strong Fighter" />
+    <img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=elis1408&repo=Jogo-MSF-Miraculous-Strong-Fighter&title_color=9333EA&icon_color=EC4899&text_color=4B5563&bg_color=FDF2F8&border_color=F9A8D4&border_radius=12" alt="Jogo MSF - Miraculous Strong Fighter" />
   </a>
 </div>
 
@@ -45,8 +45,8 @@
 ### 📊 Minhas Estatísticas no GitHub
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=elis1408&show_icons=true&title_color=9333EA&icon_color=EC4899&text_color=4B5563&bg_color=FDF2F8&border_color=F9A8D4&border_radius=12&locale=pt-br" alt="Estatísticas do GitHub" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=elis1408&layout=compact&title_color=9333EA&text_color=4B5563&bg_color=FDF2F8&border_color=F9A8D4&border_radius=12&locale=pt-br" alt="Linguagens mais usadas" />
+  <img height="165em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=elis1408&show_icons=true&title_color=9333EA&icon_color=EC4899&text_color=4B5563&bg_color=FDF2F8&border_color=F9A8D4&border_radius=12&locale=pt-br" alt="Estatísticas do GitHub" />
+  <img height="165em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=elis1408&layout=compact&title_color=9333EA&text_color=4B5563&bg_color=FDF2F8&border_color=F9A8D4&border_radius=12&locale=pt-br" alt="Linguagens mais usadas" />
 </div>
 
 ---
@@ -54,7 +54,7 @@
 ### 📈 Gráfico de Contribuições
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=elis1408&bg_color=FDF2F8&color=9333EA&line=EC4899&point=C084FC&area=true&hide_border=false&border_color=F9A8D4" alt="Gráfico de Contribuições" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=elis1408&custom_title=Gr%C3%A1fico%20de%20Contribui%C3%A7%C3%B5es&bg_color=FDF2F8&color=9333EA&line=EC4899&point=C084FC&area=true&hide_border=false&border_color=F9A8D4" alt="Gráfico de Contribuições" />
 </div>
 
 ---
